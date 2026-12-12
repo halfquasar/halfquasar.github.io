@@ -9,11 +9,9 @@
   <img src="IMG_20261031_031019.jpg" alt="图片" width="300">
 
   <hr>
-  <p id="notice">……</p>
-<script>
-  setTimeout(function() {document.getElementById("notice").remove();
-  }, 1000);
-</script>
+  <p>12.13</p>
+  <p>《長征》樂譜已上架網易雲喵</p>
+  
   <hr>
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
