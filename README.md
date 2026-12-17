@@ -12,7 +12,7 @@
   <p>12.13</p>
   <p>《長征》樂譜已上架網易雲喵</p>
   <hr>
-  <p>12.18<p>
+  <p>12.18</p>
   <p>为了解决官网打不开的问题</p>
   <p>fakeGPS的包就放这了😋</p>
  <a href="fakeGPS.apk" download>
