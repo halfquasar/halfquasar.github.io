@@ -14,7 +14,7 @@
   <hr>
   <p>为了解决官网打不开的问题</p>
   <p>fakeGPS的包就放这了😋</p>
- <a href="base(1).apk" download>
+ <a href="fakeGPS.apk" download>
   下载 Fake GPS </a>
  <hr>
   
