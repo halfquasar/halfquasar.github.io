@@ -11,8 +11,13 @@
   <hr>
   <p>12.13</p>
   <p>《長征》樂譜已上架網易雲喵</p>
-  
   <hr>
+  <p>为了解决官网打不开的问题</p>
+  <p>fakeGPS的包就放这了😋</p>
+ <a href="FakeGPS.zip" download>
+  下载 Fake GPS </a>
+ <hr>
+  
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
