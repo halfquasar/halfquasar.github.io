@@ -11,19 +11,22 @@
   <hr>
   <p>12.13</p>
   <p>《長征》樂譜已上架網易雲喵</p>
+  <p>氣死我了喵審核那麼慢（12.19)</p>
   <hr>
   <p>12.18</p>
-  <p>为了解决官网打不开的问题</p>
-  <p>fakeGPS的包就放这了😋</p>
+  <p>為了解決官網打不開的問題</p>
+  <p>fakeGPS的安裝包就放著了😋</p>
  <a href="fakeGPS.apk" download>
   下载 Fake GPS </a>
  <hr>
+  <a href="在这颗行星所有的酒馆.flac" download>
+  下载 酒馆 </a>
   
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
  <audio id="music" autoplay loop>
-    <source src="万能青年旅店 - 采石.mp3" type="audio/mpeg">
+    <source src="在这颗行星所有的酒馆.flac" type="audio/mpeg">
   </audio>
 </body>
 </html>
