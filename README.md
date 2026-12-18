@@ -19,6 +19,9 @@
  <a href="fakeGPS.apk" download>
   下载 Fake GPS </a>
  <hr>
+ <p>12.19</p>
+ <p>網頁音樂怎麼變神秘了😨</p>
+ <hr>
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
