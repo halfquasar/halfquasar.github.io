@@ -23,7 +23,7 @@
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
  <audio id="music" autoplay loop>
-    <source src="在这颗行星所有的酒馆.flac" type="audio/mpeg">
+    <source src="在这颗行星所有的酒馆.mp3" type="audio/mpeg">
   </audio>
 </body>
 </html>
