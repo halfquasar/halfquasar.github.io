@@ -19,9 +19,6 @@
  <a href="fakeGPS.apk" download>
   下载 Fake GPS </a>
  <hr>
-  <a href="在这颗行星所有的酒馆.flac" download>
-  下载 酒馆 </a>
-  
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
