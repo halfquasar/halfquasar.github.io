@@ -32,7 +32,7 @@
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
  <audio id="music" autoplay loop>
     <source src="在这颗行星所有的酒馆.mp3" type="audio/mpeg">
-  <p style="font-size: 6px; color: gray;">
+  <p style="font-size: 12px; color: gray;">
   （繁體字夠豪罷) </p>
  </audio>
 </body>
