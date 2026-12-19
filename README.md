@@ -5,13 +5,13 @@
 <body>
   <h1>你好喵！</h1>
   <p>這裡什麼都沒有喵</p>
-  <p>可能會記錄一些我認為比較重大的事情吧 </p>
+  <p>日記本and備忘錄 </p>
   <img src="IMG_20261031_031019.jpg" alt="图片" width="300">
 
   <hr>
   <p>12.13</p>
   <p>《長征》樂譜已上架網易雲喵</p>
-  <p>氣死我了喵審核那麼慢（12.19)</p>
+  <p>氣死我了喵審核那麼慢（12.20)</p>
   <hr>
   <p>12.18</p>
   <p>為了解決官網打不開的問題</p>
@@ -22,7 +22,8 @@
  <p>12.19</p>
  <p>上傳了一首神秘的音樂😨</p>
  <hr>
- <p>發現了一個好玩的網站，可以製作《超輝夜姬》的文字效果</p>
+ <p>12.20</p>
+ <p>發現了一個好玩的網頁，可以製作《超輝夜姬》的文字效果</p>
 <a href="https://kaguya-logo.omeme.net">gogogo</a>
 <img src="HalfQuasar_white.png" alt="图片" width="300">
 <hr>
@@ -31,6 +32,8 @@
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
  <audio id="music" autoplay loop>
     <source src="在这颗行星所有的酒馆.mp3" type="audio/mpeg">
-  </audio>
+  <p style="font-size: 6px; color: gray;">
+  （繁體字夠豪罷) </p>
+ </audio>
 </body>
 </html>
