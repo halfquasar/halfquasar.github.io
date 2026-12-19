@@ -24,7 +24,7 @@
  <hr>
  <p>發現了一個好玩的網站，可以製作《超輝夜姬》的文字效果</p>
 <a href="https://kaguya-logo.omeme.net">gogogo</a>
- <img src=“文字效果.jpg" alt="图片" width="300">
+ <img src=“HalfQuasar_white.png" alt="图片" width="300">
 <hr>
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
