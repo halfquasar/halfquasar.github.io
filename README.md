@@ -20,8 +20,12 @@
   下载 Fake GPS </a>
  <hr>
  <p>12.19</p>
- <p>網頁音樂怎麼變神秘了😨</p>
+ <p>上傳了一首神秘的音樂😨</p>
  <hr>
+ <p>發現了一個好玩的網站，可以製作《超輝夜姬》的文字效果</p>
+<a href="https://kaguya-logo.omeme.net">gogogo</a>
+ <img src=“文字效果.jpg" alt="图片" width="300">
+<hr>
   <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
