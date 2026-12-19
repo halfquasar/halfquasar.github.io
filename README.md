@@ -33,8 +33,6 @@
   <p style="font-size:12px; color:gray; text-align:center;">繁體字夠豪罷</p>
  <audio id="music" autoplay loop>
     <source src="在这颗行星所有的酒馆.mp3" type="audio/mpeg">
-  <p style="font-size: 12px; color: gray;">
-  （繁體字夠豪罷) </p>
  </audio>
 </body>
 </html>
