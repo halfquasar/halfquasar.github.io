@@ -26,8 +26,13 @@
  <p>發現了一個好玩的網頁，可以製作《超輝夜姬》的文字效果</p>
 <a href="https://kaguya-logo.omeme.net">gogogo</a>
 <img src="HalfQuasar_white.png" alt="图片" width="300">
-<hr>
-  <p>找到我</p>
+ <hr>
+ <p>12.21</p>
+ <p>……</p>
+ <p>濤哥生日快樂</p>
+ <p>（不是我呀😨😨😨）</p>
+ <hr>
+ <p>找到我</p>
   <a href="https://x.com/halfquasar" target="_blank">Twitter</a>
   <a href="https://youtube.com/@halfquasar?si=LmIb_FLzSOz3ma5R" target="_blank">YouTube</a>
   <p style="font-size:12px; color:gray; text-align:center;">繁體字夠豪罷</p>
